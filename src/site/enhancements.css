@@ -1,0 +1,385 @@
+.route-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: #8cac4b;
+  z-index: 1200;
+  pointer-events: none;
+  animation: route-sweep 0.45s ease-out both;
+  transform-origin: left;
+}
+@keyframes route-sweep {
+  0% {
+    transform: scaleX(0.1);
+    opacity: 1;
+  }
+  70% {
+    transform: scaleX(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+.career-site main {
+  animation: page-arrive 0.35s ease-out;
+}
+.cs-button,
+.primary-button,
+.job-card,
+.shop-product,
+.cs-category {
+  transition:
+    box-shadow 0.2s,
+    background 0.2s,
+    transform 0.2s;
+}
+.cs-button:active,
+.primary-button:active {
+  transform: scale(0.97);
+}
+.cs-category:hover,
+.shop-product:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 22px #233d2110;
+}
+.cs-faq details[open] > p {
+  animation: page-arrive 0.22s ease-out;
+}
+@keyframes page-arrive {
+  from {
+    opacity: 0.5;
+    translate: 0 7px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+.cs-community {
+  padding: 20px 0 80px;
+}
+.cs-firm-intro {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.cs-firm-intro h2 {
+  margin: 12px 0;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.cs-motion-toggle {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border: 1px solid #d9e1d0;
+  border-radius: 30px;
+  background: transparent;
+  color: #526344;
+  padding: 9px 12px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.cs-firm-window {
+  overflow: hidden;
+  border-top: 1px solid #dce2d5;
+  border-bottom: 1px solid #dce2d5;
+  margin: 22px 0 60px;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+.cs-firm-track {
+  display: flex;
+  width: max-content;
+  animation: firm-flow 30s linear infinite;
+}
+.cs-firm-group {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  padding: 30px 35px;
+}
+.cs-firm {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 25px;
+  letter-spacing: -1px;
+  font-weight: 650;
+  color: #596655;
+  white-space: nowrap;
+}
+.cs-firm > img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.firm-1 {
+  font-family: Georgia, serif;
+}
+.firm-2 {
+  font-weight: 800;
+}
+.firm-4 {
+  letter-spacing: -1.5px;
+}
+.cs-community.is-paused .cs-firm-track {
+  animation-play-state: paused;
+}
+@keyframes firm-flow {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.cs-story-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 70px;
+  align-items: center;
+}
+.cs-story-intro > svg {
+  color: #799445;
+}
+.cs-story-intro h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+  margin: 20px 0;
+}
+.cs-story-intro p {
+  color: #6d7868;
+  font-size: 14px;
+  max-width: 330px;
+}
+.cs-sample-tag {
+  display: inline-block;
+  font-size: 10px;
+  color: #76816f;
+  margin-top: 10px;
+}
+.cs-story-carousel {
+  min-width: 0;
+  background: #eaf0e2;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.cs-story-window {
+  overflow: hidden;
+}
+.cs-story-track {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.22, 0.7, 0.25, 1);
+}
+.cs-story {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 34px 36px 20px;
+}
+.cs-story-stars {
+  display: flex;
+  gap: 4px;
+  color: #779348;
+}
+.cs-story blockquote {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: -0.5px;
+  margin: 23px 0 26px;
+  min-height: 140px;
+}
+.cs-story figcaption {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.cs-story-avatar {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #d2dfbb;
+  color: #526c39;
+  font-size: 12px;
+}
+.cs-story figcaption strong {
+  display: block;
+  font-size: 12px;
+}
+.cs-story figcaption small {
+  display: block;
+  color: #7c866e;
+  font-size: 10px;
+  margin-top: 4px;
+}
+.cs-story-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 36px 25px;
+}
+.cs-story-controls > span {
+  font-size: 10px;
+  color: #7c886d;
+  margin-right: 10px;
+}
+.cs-story-controls > button {
+  display: grid;
+  place-items: center;
+  border: 1px solid #ccd8bb;
+  border-radius: 50%;
+  background: transparent;
+  width: 32px;
+  height: 32px;
+  color: #4e6637;
+  cursor: pointer;
+}
+.cs-story-dots {
+  display: flex;
+  gap: 7px;
+  margin-right: auto;
+}
+.cs-story-dots button {
+  border: 0;
+  border-radius: 10px;
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  background: #c1ceb1;
+  cursor: pointer;
+  transition: width 0.25s;
+}
+.cs-story-dots button[aria-pressed="true"] {
+  width: 24px;
+  background: #7d9851;
+}
+.cs-legal {
+  max-width: 760px;
+}
+.cs-legal h2 {
+  font-size: 24px;
+  letter-spacing: -0.5px;
+  margin: 28px 0 10px;
+}
+.cs-legal p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: #677463;
+}
+@media (max-width: 700px) {
+  .cs-community {
+    padding-bottom: 45px;
+  }
+  .cs-firm-intro h2 {
+    font-size: 25px;
+  }
+  .cs-firm-group {
+    gap: 35px;
+    padding: 23px 18px;
+  }
+  .cs-firm {
+    font-size: 21px;
+  }
+  .cs-firm-window {
+    margin-bottom: 35px;
+  }
+  .cs-story-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .cs-story-intro h2 {
+    font-size: 30px;
+  }
+  .cs-story {
+    padding: 25px 22px 15px;
+  }
+  .cs-story blockquote {
+    font-size: 19px;
+    min-height: 170px;
+  }
+  .cs-story-controls {
+    padding: 8px 22px 22px;
+  }
+  .cs-motion-toggle span {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-progress {
+    display: none;
+  }
+  .career-site main,
+  .cs-faq details[open] > p,
+  .cs-firm-track {
+    animation: none !important;
+  }
+  .cs-story-track,
+  .cs-story-dots button,
+  .cs-button,
+  .primary-button,
+  .job-card,
+  .shop-product,
+  .cs-category {
+    transition: none !important;
+  }
+  .cs-category:hover,
+  .shop-product:hover {
+    transform: none;
+  }
+  .cs-firm-group[aria-hidden="true"] {
+    display: none;
+  }
+  .cs-firm-track {
+    width: 100%;
+  }
+  .cs-firm-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+.cs-faq-preview {
+  border: 1px solid #dce4d2;
+  border-radius: 18px;
+  background: #edf2e7;
+  padding: 32px !important;
+  margin: 34px 0 54px;
+}
+.cs-faq-preview .cs-section-head h2 {
+  font-size: 30px;
+}
+.cs-faq-preview .cs-faq {
+  max-width: none;
+}
+.cs-faq-preview .cs-faq details:last-child {
+  border-bottom: 0;
+}
+.cs-faq-preview .cs-faq p {
+  color: #64705e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.cs-faq-preview .cs-section-head {
+  margin-bottom: 12px;
+}
+@media (max-width: 600px) {
+  .cs-faq-preview {
+    padding: 22px !important;
+    margin: 24px 0 35px;
+  }
+  .cs-faq-preview .cs-section-head h2 {
+    font-size: 25px;
+  }
+}

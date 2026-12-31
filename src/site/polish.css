@@ -1,0 +1,1046 @@
+/* Shared type, contrast and surface treatment for both appearances. */
+:root {
+  --ui-text: #233329;
+  --ui-muted: #566653;
+  --ui-line: #d8e2d0;
+  --ui-soft: #edf3e6;
+  --ui-shadow: 0 10px 28px #203b2410, 0 1px 3px #203b2408;
+}
+html[data-theme="dark"] {
+  --ui-text: #edf3e7;
+  --ui-muted: #bac8af;
+  --ui-line: #46583b;
+  --ui-soft: #2c3e2a;
+  --ui-shadow: 0 12px 30px #00000026;
+}
+html body {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+body :is(button, input, select, textarea) {
+  font-weight: 550;
+}
+body :is(h1, h2, h3) {
+  font-weight: 650;
+}
+body :is(input, textarea)::placeholder {
+  opacity: 1;
+  color: var(--ui-muted);
+}
+body
+  :is(
+    .career-site,
+    .career-ribbon,
+    .shop-shell,
+    .account-settings,
+    .support-root
+  ) {
+  font-size: 15px;
+  font-weight: 500;
+}
+body .career-site :is(h1, h2, h3) {
+  font-weight: 650;
+}
+body .career-site p:not(.cs-eyebrow):not(.cs-fine) {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: var(--ui-muted);
+}
+body .career-site .cs-lead {
+  font-size: 17px;
+  line-height: 1.85;
+}
+body .career-site .cs-eyebrow {
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.3px;
+}
+body .career-site .cs-fine {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--ui-muted);
+}
+body
+  :is(
+    .cs-popular,
+    .cs-footer a,
+    .cs-footer-bottom,
+    .cs-art-note,
+    .cs-floating small,
+    .cs-story figcaption small,
+    .cs-sample-tag
+  ) {
+  font-size: 12px;
+  color: var(--ui-muted);
+}
+body .cs-popular a {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--ui-muted);
+}
+body .cs-floating strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+body .cs-floating small {
+  font-size: 11px;
+}
+body .cs-story figcaption strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+body .cs-story blockquote {
+  font-size: 23px;
+  font-weight: 550;
+  line-height: 1.65;
+}
+body .cs-story-intro .cs-sample-tag {
+  font-size: 11px;
+}
+body .cs-faq summary {
+  font-size: 17px;
+  font-weight: 650;
+}
+body .career-ribbon .cs-navigation a {
+  font-size: 13px;
+  font-weight: 650;
+}
+body .cs-header-inner {
+  gap: 24px;
+}
+body .cs-header-inner > .account-control {
+  margin-left: 0;
+  order: 2;
+}
+body .cs-header-inner > .theme-toggle {
+  margin-left: auto;
+  order: 1;
+}
+body .theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-color: var(--ui-line);
+  color: var(--ui-text);
+}
+body .account-trigger-name strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+body .account-trigger-name small {
+  font-size: 11px;
+  color: var(--ui-muted);
+}
+body .account-identity small,
+body .account-identity span {
+  font-size: 12px;
+  color: var(--ui-muted);
+}
+body .account-dropdown :is(a, button) {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 12px !important;
+}
+body .account-dropdown {
+  width: 284px;
+  border-radius: 20px;
+  box-shadow: 0 18px 50px #18331f24;
+}
+body .account-settings-card :is(label, p, dt) {
+  font-size: 13px;
+  color: var(--ui-muted);
+}
+body .account-settings-card dd {
+  font-size: 15px;
+  font-weight: 600;
+}
+body .account-settings-card button {
+  font-size: 13px;
+  font-weight: 650;
+}
+body .account-settings-card {
+  border-radius: 24px;
+  border-color: var(--ui-line);
+  box-shadow: var(--ui-shadow);
+}
+body .avatar-editor-controls p {
+  font-size: 12px;
+}
+body .avatar-editor-actions button {
+  font-size: 12px;
+}
+body .avatar-editor-preview > .account-avatar,
+body .avatar-editor-preview > img {
+  width: 80px;
+  height: 80px;
+}
+body :is(.cs-search, .search-bar) {
+  border-radius: 28px;
+  box-shadow: var(--ui-shadow);
+  border-color: var(--ui-line);
+  padding: 10px 11px 10px 16px;
+  gap: 12px;
+}
+body .cs-search {
+  min-height: 74px;
+}
+body .search-bar {
+  height: 78px;
+}
+body :is(.cs-search label, .search-field, .location-field) {
+  color: var(--ui-muted);
+}
+html[data-theme] :is(.cs-search, .search-bar, .shop-search) input {
+  background: transparent !important;
+  color: var(--ui-text);
+  font-size: 14px;
+  font-weight: 550;
+}
+html[data-theme] :is(.cs-search, .search-bar, .shop-search) input::placeholder {
+  color: var(--ui-muted);
+  opacity: 1;
+}
+body .cs-search .cs-button,
+body .search-bar .search-submit {
+  border-radius: 20px;
+  font-size: 14px;
+  min-height: 50px;
+  font-weight: 700;
+}
+body
+  :is(
+    .cs-button,
+    .primary-button,
+    .secondary-button,
+    .shop-primary,
+    .shop-secondary
+  ) {
+  font-size: 13px;
+  font-weight: 650;
+  border-radius: 14px;
+}
+body
+  :is(
+    .cs-contact-form,
+    .cs-login-note,
+    .filter-panel,
+    .overview,
+    .application-card,
+    .job-card,
+    .shop-product,
+    .auth-layout
+  ) {
+  border-radius: 24px;
+  border-color: var(--ui-line);
+  box-shadow: var(--ui-shadow);
+}
+body .cs-categories > a {
+  border-radius: 18px;
+  font-size: 14px;
+  min-height: 82px;
+  border-color: var(--ui-line);
+}
+body .cs-categories strong {
+  font-weight: 650;
+}
+body .cs-path,
+body .cs-faq-preview {
+  border-radius: 26px;
+}
+body .cs-match {
+  border-radius: 30px;
+}
+body .job-title {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+body
+  :is(
+    .job-company,
+    .job-meta,
+    .job-location,
+    .job-time,
+    .job-card small,
+    .job-card-footer,
+    .job-tags span,
+    .tags span,
+    .filter-title,
+    .checkbox-row,
+    .filter-group legend,
+    .salary-range-label,
+    .category-tabs > button,
+    .sort-control,
+    .search-field,
+    .location-field,
+    .application-info p,
+    .application-date
+  ) {
+  font-size: 12px;
+  font-weight: 550;
+}
+body
+  :is(
+    .date-label,
+    .availability,
+    .profile-stat button,
+    .stat-label,
+    .stat span,
+    .profile-stat span,
+    .overview-intro p,
+    .ai-card-footer
+  ) {
+  font-size: 12px;
+  color: var(--ui-muted);
+}
+body
+  :is(
+    .job-card p,
+    .job-meta,
+    .job-card small,
+    .checkbox-row,
+    .filter-group legend,
+    .salary-range-label,
+    .sort-control,
+    .category-tabs > button,
+    .notifications p,
+    .modal-header p,
+    .stack-form label small
+  ) {
+  color: var(--ui-muted);
+}
+body .job-card {
+  padding: 22px;
+}
+body .company-name {
+  font-size: 13px;
+  font-weight: 650;
+}
+body .job-tags > span {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 9px;
+}
+body .job-card-bottom .salary {
+  font-size: 19px;
+  font-weight: 700;
+}
+body .job-card-bottom .salary > span {
+  font-size: 11px;
+  color: var(--ui-muted);
+}
+body
+  .job-card.featured
+  :is(
+    .job-time,
+    .job-location,
+    .job-tags > span,
+    .job-card-bottom .salary > span
+  ) {
+  color: #c6d6bc;
+}
+body .ai-card > p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+body .ai-card > button {
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 15px;
+}
+body .filter-group legend {
+  font-weight: 700;
+}
+body :is(.stack-form label, .application-note) {
+  font-size: 14px;
+  font-weight: 650;
+}
+body
+  :is(
+    .stack-form input,
+    .stack-form select,
+    .stack-form textarea,
+    .application-note textarea,
+    .account-settings-card input
+  ) {
+  font-size: 14px;
+  font-weight: 550;
+  border-radius: 13px;
+  min-height: 47px;
+}
+body .modal {
+  border-radius: 27px;
+  padding: 30px;
+  animation: soft-dialog 0.34s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+body .modal-header h2 {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+body .modal-header p {
+  font-size: 14px;
+}
+body .auth-form-panel > p,
+body .auth-story > p,
+body .auth-footnote {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ui-muted);
+}
+body .auth-story > p {
+  color: #c4d4b5;
+}
+body .auth-input {
+  border-radius: 14px;
+  min-height: 49px;
+}
+body .auth-input input {
+  font-size: 14px;
+}
+body .auth-mode-tabs button {
+  font-size: 14px;
+  font-weight: 650;
+}
+body
+  :is(
+    .shop-eyebrow,
+    .shop-result-count,
+    .shop-product-info small,
+    .shop-product p,
+    .shop-filters label,
+    .shop-categories button,
+    .shop-product-meta,
+    .shop-footer small,
+    .shop-footer > span,
+    .shop-review p
+  ) {
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--ui-muted);
+}
+body .shop-product h3 {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+body .shop-product-body {
+  padding: 22px;
+}
+body .shop-search {
+  border-radius: 21px;
+  padding: 13px 16px;
+  border-color: var(--ui-line);
+  min-height: 50px;
+}
+body .shop-filters select,
+body .shop-filters input {
+  font-size: 14px;
+  border-radius: 12px;
+}
+body .support-body p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--ui-muted);
+}
+body
+  :is(
+    .support-questions button,
+    .support-tabs button,
+    .support-compose textarea,
+    .support-primary,
+    .support-thread-list span
+  ) {
+  font-size: 13px !important;
+  font-weight: 600;
+}
+body .support-body :is(small, .support-compose label, .support-kicker) {
+  font-size: 11px;
+  color: var(--ui-muted);
+}
+body .support-note {
+  font-size: 12px !important;
+  line-height: 1.65;
+}
+body .support-foot {
+  font-size: 11px;
+  color: var(--ui-muted);
+}
+body .support-panel {
+  border-radius: 24px;
+}
+body .career-site main {
+  animation: none;
+}
+.route-progress {
+  animation-duration: 0.6s;
+}
+@keyframes soft-dialog {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+html body .kariyer-admin {
+  font-size: 15px;
+  font-weight: 500;
+}
+html body .kariyer-admin .ka-topbar > .theme-toggle {
+  margin-left: auto;
+  order: 0;
+}
+html body .kariyer-admin .ka-topbar > .account-control {
+  margin-left: 12px;
+  order: 0;
+}
+html
+  body
+  .kariyer-admin
+  :is(.sidebar-link, .table, .ka-field, .form-control, .form-select, .btn) {
+  font-size: 13px;
+  font-weight: 550;
+}
+html
+  body
+  .kariyer-admin
+  :is(
+    .ka-kpi small,
+    .ka-kpi span,
+    .ka-page-heading p,
+    .ka-nav-label,
+    .ka-footer,
+    .ka-presence small
+  ) {
+  font-size: 12px;
+  color: var(--ui-muted);
+}
+html body .kariyer-admin :is(.card, .ka-kpi, .ka-card, .ka-table-wrap) {
+  border-radius: 22px;
+  border-color: var(--ui-line);
+}
+html body .kariyer-admin .ka-dialog {
+  border-radius: 25px;
+  animation: soft-dialog 0.34s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+body .search-field kbd {
+  font-size: 10px;
+  color: var(--ui-muted);
+  background: var(--ui-soft);
+  border-radius: 7px;
+}
+html body .kariyer-admin .table small,
+html body .kariyer-admin .ka-topbar > span {
+  font-size: 12px;
+  color: var(--ui-muted);
+}
+html[data-theme="dark"]
+  :is(
+    .cs-contact-form,
+    .cs-login-note,
+    .filter-panel,
+    .overview,
+    .application-card,
+    .job-card,
+    .shop-product,
+    .auth-layout,
+    .account-settings-card,
+    .cs-search,
+    .search-bar,
+    .shop-search
+  ) {
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"]
+  :is(
+    .career-site p:not(.cs-eyebrow),
+    .cs-popular,
+    .cs-popular a,
+    .cs-footer a,
+    .cs-floating small,
+    .cs-story figcaption small,
+    .cs-sample-tag,
+    .account-trigger-name small,
+    .account-identity small,
+    .account-identity span,
+    .account-settings-card p,
+    .account-settings-card label,
+    .account-settings-card dt,
+    .support-body p,
+    .support-body small,
+    .support-foot,
+    .shop-shell p,
+    .shop-result-count,
+    .shop-product-meta,
+    .date-label,
+    .job-company,
+    .job-meta,
+    .job-card small,
+    .checkbox-row,
+    .filter-group legend,
+    .salary-range-label,
+    .category-tabs > button,
+    .sort-control,
+    .profile-stat button
+  ) {
+  color: var(--ui-muted);
+}
+html[data-theme="dark"] .cs-story blockquote,
+html[data-theme="dark"] .job-title {
+  color: var(--ui-text);
+}
+html[data-theme="dark"] .category-tabs > button.selected {
+  color: #e7f2db;
+  background: #3a532d;
+}
+html[data-theme="dark"] .support-bubble p {
+  color: #e4efdb;
+}
+html[data-theme]
+  :is(
+    .welcome-row p,
+    .career-resource-promo p,
+    .section-heading p,
+    .results-row > p,
+    .sort-controls > label,
+    .sort-controls select,
+    .stat small,
+    .job-time
+  ) {
+  color: var(--ui-muted);
+}
+body :is(.welcome-row p, .career-resource-promo p, .section-heading p) {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+body .stat small {
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: normal;
+}
+body :is(.results-row > p, .sort-controls > label, .sort-controls select) {
+  font-size: 12px;
+}
+html[data-theme] .section-heading h2 > span,
+html[data-theme] .ai-card-symbol > span {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+}
+html[data-theme] .ai-card-symbol svg {
+  color: var(--ui-text);
+}
+html[data-theme] .job-card.featured .job-time {
+  color: #c6d6bc;
+}
+/* Context surfaces need their own dark backgrounds, including modal content. */
+html[data-theme="dark"] .cs-training {
+  background: var(--surface);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"] .cs-article-next {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"] .cs-article-next h2 {
+  color: var(--ui-text);
+}
+html[data-theme="dark"]
+  :is(.cs-editorial-art > span, .cs-editorial-art small, .cs-skip) {
+  color: #233329;
+}
+html[data-theme="dark"]
+  :is(.shop-hero, .shop-bottom-banner, .shop-header nav b) {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"]
+  :is(
+    .shop-hero h1,
+    .shop-bottom-banner h2,
+    .shop-bottom-banner button,
+    .shop-detail dd,
+    .shop-detail-price
+  ) {
+  color: var(--ui-text);
+}
+html[data-theme="dark"]
+  :is(
+    .shop-hero p,
+    .shop-eyebrow,
+    .shop-bottom-banner p,
+    .shop-bottom-banner > span,
+    .shop-detail dt
+  ) {
+  color: var(--ui-muted);
+}
+html[data-theme="dark"] .shop-product-bottom button {
+  color: #1e2e20;
+}
+html[data-theme="dark"] .shop-header nav .shop-cart-button {
+  background: #bddc87;
+  color: #1e2e20;
+}
+html[data-theme="dark"]
+  :is(
+    .bottom-banner,
+    .ai-modal-hero,
+    .profile-intro,
+    .demo-notice,
+    .detail-match,
+    .shop-note,
+    .shop-status,
+    .shop-order-success,
+    .guide-list > div > span
+  ) {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"] :is(.empty-state, .ai-result) {
+  background: var(--surface);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"]
+  :is(
+    .bottom-banner strong,
+    .bottom-banner button,
+    .ai-modal-hero h3,
+    .profile-intro strong,
+    .shop-order-success h3
+  ) {
+  color: var(--ui-text);
+}
+html[data-theme="dark"]
+  :is(
+    .bottom-banner p,
+    .ai-modal-hero p,
+    .ai-profile p,
+    .profile-intro p,
+    .demo-notice,
+    .detail-match span,
+    .detail-body p,
+    .detail-body li,
+    .empty-state p,
+    .ai-loading p,
+    .ai-result p,
+    .ai-result small,
+    .ai-note,
+    .privacy-note,
+    .shop-note,
+    .shop-order-success p
+  ) {
+  color: var(--ui-muted);
+}
+html[data-theme="dark"]
+  :is(
+    .modal-header .icon-button,
+    .pagination .page-arrow,
+    .icon-button:hover,
+    .empty-state > span,
+    .skill-tags span,
+    .ai-orb
+  ) {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"] .ai-orb {
+  box-shadow: 0 0 0 7px #344b2c;
+}
+html[data-theme="dark"] .large-avatar {
+  background: #405b32;
+  color: #edf3e7;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(
+    .ka-dialog > header,
+    .ka-pending,
+    .ka-highlight,
+    .ka-upload,
+    .ka-image,
+    .ka-notice,
+    .ka-icon:hover
+  ) {
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  border-color: var(--ui-line);
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(
+    .ka-dialog > header h2,
+    .ka-dialog > header button,
+    .ka-pending b,
+    .ka-notice
+  ) {
+  color: var(--ui-text);
+}
+html[data-theme="dark"] .kariyer-admin .form-control:disabled {
+  background: var(--ui-soft);
+  color: var(--ui-muted);
+}
+html[data-theme="dark"] .kariyer-admin .ka-error {
+  background: #462e28;
+  color: #f4c9b9;
+}
+html[data-theme="dark"]
+  :is(.text-button, .result-score, .ai-result-heading > span) {
+  color: #c5e3a0;
+}
+html[data-theme="dark"] :is(.inline-error, .portal-status.error) {
+  background: #462e28;
+  color: #f4c9b9;
+  border-color: #755343;
+}
+body .bottom-banner {
+  border-radius: 22px;
+}
+body .bottom-banner strong {
+  font-size: 14px;
+}
+body .bottom-banner p,
+body .bottom-banner button {
+  font-size: 13px;
+  line-height: 1.75;
+}
+body .ai-modal-hero p,
+body .ai-profile p,
+body .demo-notice,
+body .empty-state p,
+body .shop-note {
+  font-size: 13px;
+  line-height: 1.75;
+}
+body .ai-modal-hero {
+  border-radius: 22px;
+}
+@media (max-width: 1200px) {
+  body .cs-header-inner {
+    gap: 14px;
+  }
+  body .account-trigger-name {
+    max-width: 105px;
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  body .cs-header-inner {
+    gap: 10px;
+  }
+  body .cs-header-inner > .theme-toggle {
+    margin-left: auto;
+    order: 2;
+  }
+  body .cs-header-inner > .account-control {
+    margin-left: 0;
+    order: 3;
+  }
+  body .career-ribbon .cs-menu {
+    order: 4;
+  }
+  body .career-ribbon .cs-navigation {
+    order: 5;
+  }
+  body .theme-toggle {
+    width: 34px;
+    height: 34px;
+  }
+  body .cs-brand .kariyerly-brand {
+    font-size: 25px;
+    gap: 5px;
+  }
+  body .cs-brand .kariyerly-mark {
+    width: 32px;
+    height: 32px;
+  }
+  body .account-dropdown {
+    width: min(284px, calc(100vw - 32px));
+    right: -32px;
+  }
+  body .career-ribbon .cs-header-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+@media (max-width: 600px) {
+  body .career-app-frame .topbar nav {
+    display: none;
+  }
+  body .career-app-frame .topbar {
+    height: auto;
+    min-height: 60px;
+    gap: 0;
+  }
+  body .career-app-frame .topbar-actions {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  body .career-app-frame .topbar-actions > .avatar {
+    display: none;
+  }
+  body .overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    height: auto;
+    min-height: 0;
+    gap: 8px;
+    padding: 12px;
+  }
+  body .overview :is(.stat, .profile-stat) {
+    min-width: 0;
+    height: auto;
+    min-height: 106px;
+    padding: 12px 6px;
+    white-space: normal;
+    border: 0;
+  }
+  body .overview .stat > div {
+    min-width: 0;
+    gap: 4px;
+  }
+  body .overview .stat span {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+  }
+  body .overview .stat strong {
+    font-size: 27px;
+  }
+  body .search-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px;
+  }
+  body .search-bar > :is(.search-field, .location-field, .search-submit) {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+  body .search-bar > :is(.search-field, .location-field) {
+    padding: 8px 0;
+    border-right: 0;
+  }
+  body .search-bar > .search-field {
+    border-bottom: 1px solid var(--ui-line);
+  }
+  body .search-field kbd {
+    display: none;
+  }
+  body .jobs-toolbar {
+    flex-wrap: wrap;
+  }
+  body .category-tabs {
+    width: 100%;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+  body .layout-toggle {
+    margin-left: auto;
+  }
+  body .section-heading h2 {
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+  body .results-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  body .job-card-footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  body .job-card-bottom {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  body .details-button {
+    font-size: 12px;
+    padding: 10px 12px;
+    border-radius: 12px;
+  }
+  body .career-app-frame .cs-brand .kariyerly-brand > b {
+    display: none;
+  }
+  body .cs-header-inner {
+    gap: 8px;
+  }
+  body .account-trigger {
+    padding: 3px 5px 3px 3px;
+  }
+  body .account-trigger > svg {
+    display: none;
+  }
+  body .account-avatar {
+    width: 31px;
+    height: 31px;
+  }
+  body .career-ribbon .cs-menu {
+    padding: 3px;
+  }
+  body .cs-search {
+    padding: 12px;
+    gap: 8px;
+    border-radius: 24px;
+  }
+  body .cs-search label {
+    padding: 4px 7px;
+  }
+  body .cs-search .cs-button {
+    border-radius: 16px;
+  }
+  body .career-site .cs-lead {
+    font-size: 16px;
+  }
+  body .cs-story blockquote {
+    font-size: 20px;
+  }
+  body .job-card {
+    padding: 18px;
+  }
+  body .modal {
+    padding: 22px;
+    border-radius: 22px;
+  }
+  body .modal-header h2 {
+    font-size: 22px;
+  }
+  body .account-dropdown {
+    max-height: calc(100dvh - 100px);
+  }
+  body .account-settings-card {
+    padding: 22px;
+  }
+  body .search-bar {
+    height: auto;
+    min-height: 70px;
+    border-radius: 22px;
+  }
+  body .shop-search {
+    min-height: 48px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body .modal,
+  html body .kariyer-admin .ka-dialog {
+    animation: none !important;
+  }
+  .route-progress {
+    animation: none !important;
+  }
+}

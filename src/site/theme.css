@@ -1,0 +1,677 @@
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #dbe3d1;
+  border-radius: 50%;
+  color: #627a47;
+  flex-shrink: 0;
+  order: 2;
+}
+.theme-toggle:hover {
+  background: #e9efdf;
+}
+.account-avatar {
+  overflow: hidden;
+}
+.account-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.avatar > .account-avatar,
+.rail-avatar > .account-avatar {
+  width: 100%;
+  height: 100%;
+}
+.avatar:has(> .account-avatar),
+.rail-avatar:has(> .account-avatar) {
+  padding: 0;
+  overflow: hidden;
+}
+.avatar-uploader {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #e3e9dc;
+}
+.avatar-editor-preview {
+  position: relative;
+  flex-shrink: 0;
+}
+.avatar-editor-preview > .account-avatar,
+.avatar-editor-preview > img {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  object-fit: cover;
+  font-size: 22px;
+}
+.avatar-camera {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25px;
+  height: 25px;
+  border: 2px solid white;
+  background: #ddebba;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #506f31;
+}
+.avatar-editor-controls {
+  flex: 1;
+  min-width: 170px;
+}
+.avatar-editor-controls strong {
+  font-size: 13px;
+}
+.avatar-editor-controls p {
+  font-size: 10px;
+  margin: 4px 0 9px;
+}
+.avatar-editor-actions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.avatar-editor-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  padding: 8px 10px;
+}
+.avatar-editor-actions .avatar-remove {
+  background: #eff3e8;
+  color: #6e805c;
+}
+.avatar-file-input {
+  position: absolute;
+  width: 1px !important;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0 !important;
+}
+.avatar-uploader > .account-settings-feedback {
+  flex-basis: 100%;
+  margin: 0;
+}
+.theme-settings {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e3e9dc;
+}
+.theme-settings h3 {
+  font-size: 14px;
+}
+.theme-settings [role="group"] {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.theme-settings button {
+  background: #f1f5e9;
+  color: #60744b;
+  border: 1px solid #dae4cd;
+}
+.theme-settings button[aria-pressed="true"] {
+  border-color: #8ba954;
+  background: #dfedc5;
+  color: #344c29;
+}
+.account-menu-bottom button:first-child {
+  color: #687e50 !important;
+}
+.career-ribbon > .cs-header-inner > .theme-toggle {
+  margin-left: 0;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e3ebdf;
+  --muted: #a5b29f;
+  --line: #344134;
+  --surface: #202a23;
+  --lime: #c5e58a;
+  background: #151c18;
+  color: #e3ebdf;
+}
+html[data-theme="dark"] body {
+  background: #151c18;
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(.auth-layout, .auth-form-panel, .auth-input, .auth-mode-tabs) {
+  background: #202a23;
+  color: #e3ebdf;
+  border-color: #3a4934;
+}
+html[data-theme="dark"] .auth-story {
+  background: #253b2b;
+  color: #e3ebdf;
+}
+html[data-theme="dark"] .auth-story :is(h2, p, strong) {
+  color: #d9e8ce;
+}
+html[data-theme="dark"] .auth-mode-tabs button.active {
+  background: #3d532e;
+  color: #e2efd5;
+}
+html[data-theme="dark"]
+  :is(
+    .career-site,
+    .career-ribbon,
+    .shop-shell,
+    .app-shell,
+    .workspace,
+    .boot-screen,
+    .public-shell,
+    .auth-shell,
+    .account-settings
+  ) {
+  --cs-ink: #e3ebdf;
+  --cs-muted: #a5b29f;
+  --ink: #e3ebdf;
+  --surface: #202a23;
+  --line: #344134;
+  background: #151c18;
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(
+    .career-ribbon,
+    .cs-footer,
+    .cs-footer-bottom,
+    .shop-header,
+    .shop-footer,
+    .topbar
+  ) {
+  border-color: #344134;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-search,
+    .cs-categories > a,
+    .cs-training-card,
+    .cs-contact-form,
+    .cs-login-note,
+    .cs-search input,
+    .account-settings-card,
+    .account-dropdown,
+    .account-trigger,
+    .job-card,
+    .application-card,
+    .filter-panel,
+    .overview,
+    .search-bar,
+    .notifications,
+    .modal,
+    .auth-card,
+    .shop-product,
+    .shop-search,
+    .shop-modal,
+    .shop-cart-row,
+    .shop-order,
+    .shop-checkout,
+    .shop-summary,
+    .shop-review,
+    .support-panel
+  ) {
+  background: #202a23;
+  color: #e3ebdf;
+  border-color: #3a4838;
+}
+html[data-theme="dark"] :is(h1, h2, h3, h4, summary) {
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(
+    .career-site p,
+    .career-site .cs-fine,
+    .cs-lead,
+    .cs-story-intro p,
+    .cs-story figcaption small,
+    .cs-sample-tag,
+    .cs-firm,
+    .account-settings-lead,
+    .account-settings-card p,
+    .account-settings-card dt,
+    .account-settings-card label,
+    .account-trigger-name small,
+    .account-identity small,
+    .account-identity span,
+    .shop-shell p,
+    .date-label,
+    .job-description,
+    .job-company,
+    .stat-label,
+    .filter-group legend,
+    .section-heading p,
+    .auth-subtitle
+  ) {
+  color: #a5b29f;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-brand,
+    .brand,
+    .kariyerly-brand,
+    .account-settings-card dd,
+    .account-trigger-name strong,
+    .job-title,
+    .shop-product h3,
+    .shop-product h2,
+    .filter-title,
+    .account-identity strong
+  ) {
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-hero-art,
+    .cs-path,
+    .cs-path:last-child,
+    .cs-story-carousel,
+    .cs-faq-preview,
+    .cs-banner,
+    .cs-contact-aside,
+    .cs-about aside,
+    .career-resource-promo,
+    .shop-hero-art,
+    .help-card,
+    .auth-aside
+  ) {
+  background: #253b2b;
+  color: #e3ebdf;
+  border-color: #3b5135;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-art-title,
+    .cs-art-note,
+    .cs-path h2,
+    .cs-banner h2,
+    .shop-art-caption
+  ) {
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-art-title span,
+    .cs-hero em,
+    .shop-hero em,
+    .cs-story-stars,
+    .cs-text-link,
+    .cs-dot,
+    .cs-match svg
+  ) {
+  color: #bfdb8a;
+}
+html[data-theme="dark"]
+  :is(.cs-floating, .cs-match-art > span, .shop-floating) {
+  background: #30412d;
+  color: #e3ebdf;
+  border-color: #48613e;
+}
+html[data-theme="dark"] :is(.cs-floating strong, .shop-floating strong) {
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-firm-window,
+    .cs-faq details,
+    .cs-match,
+    .account-identity,
+    .account-menu-bottom,
+    .theme-settings,
+    .avatar-uploader
+  ) {
+  border-color: #3b4b35;
+}
+html[data-theme="dark"] :is(.cs-firm, .cs-firm > span) {
+  color: #c6d2bd;
+}
+html[data-theme="dark"]
+  :is(
+    .cs-button,
+    .primary-button,
+    .shop-primary,
+    .account-settings-card button:not(.avatar-remove),
+    .support-primary
+  ) {
+  background: #bfdc8a;
+  color: #1e2e20 !important;
+  border-color: #bfdc8a;
+}
+html[data-theme="dark"]
+  :is(.cs-button:hover, .primary-button:hover, .shop-primary:hover) {
+  background: #d0e99f !important;
+  color: #1e2e20 !important;
+}
+html[data-theme="dark"]
+  :is(
+    .secondary-button,
+    .cs-motion-toggle,
+    .cs-story-controls > button,
+    .shop-secondary,
+    .view-toggle,
+    .sort-control,
+    .filter-toggle
+  ) {
+  color: #c1d5ac;
+  background: #263326;
+  border-color: #425439;
+}
+html[data-theme="dark"]
+  :is(
+    input:not([type="checkbox"]):not([type="range"]):not([type="radio"]),
+    select,
+    textarea
+  ) {
+  background: #18211b;
+  color: #e3ebdf;
+  border-color: #405039;
+}
+html[data-theme="dark"] :is(input, textarea)::placeholder {
+  color: #82917b;
+}
+html[data-theme="dark"] .account-dropdown :is(a, button) {
+  color: #d1dfc5 !important;
+}
+html[data-theme="dark"] .account-dropdown :is(a, button):hover,
+html[data-theme="dark"] .account-dropdown :is(a, button):focus-visible {
+  background: #30412b;
+}
+html[data-theme="dark"] .account-menu-bottom button:last-child {
+  color: #ecaa91 !important;
+}
+html[data-theme="dark"] .account-avatar {
+  background: #3a532e;
+  color: #d5eabc;
+}
+html[data-theme="dark"] .theme-toggle {
+  color: #c7df9e;
+  background: #273425;
+  border-color: #405535;
+}
+html[data-theme="dark"] .theme-settings button[aria-pressed="false"] {
+  background: #263426;
+  color: #b4c59f !important;
+  border-color: #415337;
+}
+html[data-theme="dark"] .avatar-editor-actions .avatar-remove {
+  background: #30412d;
+  color: #c5d4b4;
+}
+html[data-theme="dark"] .account-settings-card .account-settings-feedback {
+  background: #304a29;
+  color: #c4e0a2;
+}
+html[data-theme="dark"]
+  .account-settings-card
+  .account-settings-feedback.error {
+  background: #4a2c26;
+  color: #efb29c;
+}
+html[data-theme="dark"] .kariyerly-mark {
+  background: #dfe9d3;
+  border-radius: 8px;
+}
+html[data-theme="dark"] .account-admin-tag {
+  background: #405832;
+  color: #d6e9bd;
+}
+html[data-theme="dark"] .support-root {
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  :is(.support-head, .support-answer, .support-bubble.mine) {
+  background: #304729;
+  color: #e1eed3;
+}
+html[data-theme="dark"] :is(.support-tabs, .support-foot, .support-compose) {
+  border-color: #3d4e34;
+  background: #202a23;
+}
+html[data-theme="dark"]
+  :is(
+    .support-note,
+    .support-questions button,
+    .support-thread-list button,
+    .support-bubble.team
+  ) {
+  background: #293529;
+  color: #d8e4ce;
+  border-color: #405236;
+}
+html[data-theme="dark"]
+  :is(
+    .support-body p,
+    .support-body small,
+    .support-foot,
+    .support-compose label,
+    .support-tabs button
+  ) {
+  color: #a8ba98;
+}
+html[data-theme="dark"] .support-body :is(a, .support-back) {
+  color: #c3df96;
+}
+html[data-theme="dark"] .support-tabs button[aria-pressed="true"] {
+  color: #cbe3ab;
+  border-color: #b5d58b;
+}
+html[data-theme="dark"] .support-bubble p {
+  color: #dcebd1;
+}
+html[data-theme="dark"]
+  :is(
+    .tags span,
+    .job-tags span,
+    .shop-tags span,
+    .shop-categories button,
+    .filter-chip,
+    .profile-tag
+  ) {
+  background: #30412b;
+  color: #c4d9ad;
+  border-color: #465a38;
+}
+html[data-theme="dark"] :is(.job-card.featured, .job-card.dark) {
+  background: #0d1510;
+  color: #e2efd8;
+}
+html[data-theme="dark"] .cs-orbit {
+  border-color: #5b7145;
+}
+html[data-theme="dark"] .cs-popular a {
+  color: #b8cd9f;
+}
+html[data-theme="dark"]
+  :is(
+    .shop-order-row,
+    .shop-quantity button,
+    .shop-icon-button,
+    .shop-test-buttons button,
+    .shop-filters label
+  ) {
+  background: #283827;
+  color: #d8e7c9;
+  border-color: #455b39;
+}
+html[data-theme="dark"]
+  .cs-firm
+  > img:is([src$="notion.svg"], [src$="apple.svg"], [src$="openai.svg"]) {
+  filter: brightness(0) invert(1);
+}
+html[data-theme="dark"] .ai-card {
+  background: #29402c;
+  color: #e3ebdf;
+  border-color: #425e37;
+}
+html[data-theme="dark"] .ai-card p {
+  color: #afc19e;
+}
+html[data-theme="dark"] .ai-card > button {
+  background: #bddc87;
+  color: #1f321f;
+}
+html[data-theme="dark"] .topbar nav > button.nav-active {
+  background: #bddc87;
+  color: #1f321f;
+}
+html[data-theme="dark"]
+  :is(
+    .category-tabs > button.selected,
+    .layout-toggle > button.selected,
+    .overview-icon
+  ) {
+  background: #344c2c;
+  color: #d4e9bc;
+  border-color: #516b3f;
+}
+html[data-theme="dark"] .avatar {
+  border-color: #405134;
+  background: #30442c;
+}
+html[data-theme="dark"] .cs-match-art {
+  background: radial-gradient(ellipse, #304c29, transparent 65%);
+}
+html[data-theme="dark"] .icon-rail {
+  background: #101912;
+}
+html[data-theme="dark"]
+  :is(
+    .stat,
+    .profile-stat,
+    .search-field,
+    .location-field,
+    .filter-group,
+    .applications-list,
+    .job-card-footer
+  ) {
+  border-color: #3a4933;
+}
+html[data-theme="dark"] .portal-status {
+  background: #2e4327;
+  color: #d5e8c2;
+  border-color: #425b36;
+}
+html[data-theme="dark"] :is(.error, .field-error, .form-error) {
+  color: #f1ac98;
+}
+html[data-theme="dark"] body.kariyer-admin-body,
+html[data-theme="dark"] .kariyer-admin {
+  --ka-ink: #e3ebdf;
+  --ka-muted: #a7b69e;
+  background: #151c18;
+  color: #e3ebdf;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(
+    .main,
+    .content,
+    .sidebar,
+    .sidebar-content,
+    .ka-topbar,
+    .ka-workspace,
+    .ka-presence,
+    .ka-dialog,
+    .ka-modal,
+    .card,
+    .ka-card,
+    .ka-kpi,
+    .ka-table-wrap,
+    .ka-form-body
+  ) {
+  background: #202a23;
+  color: #e3ebdf;
+  border-color: #3b4c34;
+}
+html[data-theme="dark"] .kariyer-admin :is(.sidebar, .sidebar-content) {
+  background: #18241b;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(
+    .sidebar-link,
+    .ka-brand,
+    .ka-brand b,
+    .ka-page-heading h1,
+    .ka-field,
+    .table,
+    .table td,
+    .table th,
+    .ka-chart-title,
+    .ka-kpi strong,
+    .ka-kpi b
+  ) {
+  color: #dbe9ce;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(.sidebar-link.active, .ka-presence li, .ka-conversation article.is-team) {
+  background: #344d29;
+  color: #e1efd4;
+  border-color: #4d653c;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(.table > :not(caption) > * > *, .ka-conversation article) {
+  background: #202a23;
+  color: #dbe9ce;
+  border-color: #3e5036;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(.table thead th, .ka-badge, .ka-chart-column, .ka-chip) {
+  background: #2c3d28;
+  color: #c4dbae;
+}
+html[data-theme="dark"] .kariyer-admin :is(.ka-primary, .btn-primary) {
+  background: #bddc87;
+  color: #20321f;
+}
+html[data-theme="dark"] .kariyer-admin :is(.form-control, .form-select) {
+  background: #17201a;
+  color: #e3ebdf;
+  border-color: #405039;
+}
+html[data-theme="dark"]
+  .kariyer-admin
+  :is(
+    .text-muted,
+    .ka-page-heading p,
+    .ka-nav-label,
+    .ka-footer,
+    .ka-field small
+  ) {
+  color: #9caf90 !important;
+}
+html[data-theme="dark"] .kariyer-admin .account-dropdown {
+  background: #202a23;
+  border-color: #3b4c34;
+}
+html[data-theme="dark"] .kariyer-admin .ka-topbar .account-control {
+  order: 0;
+}
+@media (max-width: 1000px) {
+  .career-ribbon .theme-toggle {
+    margin-left: auto;
+    order: 2;
+  }
+  .career-ribbon .cs-menu {
+    order: 3;
+  }
+  .career-ribbon .cs-navigation {
+    order: 4;
+  }
+}

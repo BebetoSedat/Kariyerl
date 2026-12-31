@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <script>
+      try {
+        const t = localStorage.getItem("kariyerly-theme");
+        document.documentElement.dataset.theme = ["light", "dark"].includes(t)
+          ? t
+          : matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
+      document.documentElement.style.colorScheme =
+        document.documentElement.dataset.theme;
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#161919" />
+    <meta
+      name="description"
+      content="Kariyerly ile yeteneklerine uygun iş ve stajları keşfet, yapay zekâ ile eşleş ve başvurularını takip et."
+    />
+    <title>Kariyerly — Bir sonraki adımın</title>
+    <link rel="icon" type="image/png" href="/brand/kariyerly-mark.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
